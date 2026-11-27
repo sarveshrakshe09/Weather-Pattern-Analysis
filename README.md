@@ -1,4 +1,4 @@
-# 🌦️ 10-Year Historical Weather Pattern Analysis
+# 🌦️ Weather Pattern Analysis
 
 An end-to-end time-series data pipeline and Exploratory Data Analysis (EDA) project built in Python (`pandas` & `matplotlib`). This project ingests 10 years of daily meteorological data via REST API, resolves common date-parsing and time-zone alignment pitfalls, and identifies seasonal rainfall patterns alongside multi-year temperature shifts.
 
